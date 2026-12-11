@@ -1,0 +1,24 @@
+/* Page styling */
+body {
+    background-color: lightpink;
+    font-family: Arial, sans-serif;
+    color: darkcyan;
+    padding: 20px;
+}
+
+/* Main heading */
+h1 {
+    background-color: turquoise;
+    color: #8B3500;
+    padding: 10px;
+}
+
+/* Smaller headings */
+h2 {
+    color: #A84300;
+}
+
+/* Paragraph spacing */
+p {
+    margin: 10px;
+}
